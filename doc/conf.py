@@ -33,7 +33,6 @@ except:
 # -- General configuration ---------------------------------------------------
 
 extensions = [
-    "sphinx.ext.autosectionlabel",  # Automatically generate section labels
     "sphinx.ext.intersphinx",  # Reference other doc projects
 ]
 
@@ -52,3 +51,4 @@ intersphinx_mapping = {
         None,
     ),
 }
+intersphinx_disabled_reftypes = []
