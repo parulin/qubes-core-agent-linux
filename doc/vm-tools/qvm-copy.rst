@@ -8,17 +8,40 @@ NAME
 ====
 qvm-copy - copy specified files to a destination VM. Prompt user to select a destination VM.
 
-.. warning:: Does not work in dom0.
+.. warning:: Does not work in dom0. See: :doc:`qvm-copy-to-vm`
 
 SYNOPSIS
 ========
-| qvm-copy [--without-progress] file [file]+
+| qvm-copy [:option:`--without-progress`] [:option:`--ignore-symlinks`] :samp:`FILE` :samp:`[FILE ...]`
+
+Copy :samp:`:samp:`FILE`` to :file:`~/QubesIncoming/{[THIS QUBE'S NAME]}/` in the destination qube.
+
+You will be prompted to select the destination qube. If :samp:`:samp:`FILE`` is a directory, it will be copied recursively.
 
 OPTIONS
 =======
-.. option:: --without-progress
 
-    Don't display progress info
+If there is a conflict, later options override earlier options.
+
+.. option:: --no-ignore-symlinks 
+
+   Do not ignore symbolic links (default).
+
+.. option:: --ignore-symlinks 
+
+   Ignore symbolic links.
+
+.. option:: --with-progress 
+
+   Show a progress indicator (default).
+
+.. option:: --without-progress 
+
+   Do not show a progress indicator.
+
+.. option:: -h, --help
+
+   Show this message and exit.
 
 
 AUTHORS

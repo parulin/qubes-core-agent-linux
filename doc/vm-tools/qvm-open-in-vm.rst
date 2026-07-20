@@ -13,8 +13,14 @@ SYNOPSIS
 | qvm-open-in-vm vmname filename
 | qvm-open-in-vm vmname URL
 
+:program:`qvm-open-in-vm` [:option:`--view-only`] :samp:`qube_name` :samp:`filename`
+
 OPTIONS
 =======
+
+.. option:: --view-only
+
+   ...
 
 AUTHORS
 =======
